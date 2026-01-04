@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AgentFrameworkQuickStart", "AgentFrameworkQuickStart\AgentFrameworkQuickStart.csproj", "{530B9E88-90F3-1849-8571-CAB1195E3550}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{530B9E88-90F3-1849-8571-CAB1195E3550}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{530B9E88-90F3-1849-8571-CAB1195E3550}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{530B9E88-90F3-1849-8571-CAB1195E3550}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{530B9E88-90F3-1849-8571-CAB1195E3550}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6199CF1B-0CB8-432D-8298-913AC75DDA26}
+	EndGlobalSection
+EndGlobal

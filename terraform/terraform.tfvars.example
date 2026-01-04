@@ -1,0 +1,32 @@
+# Example terraform.tfvars
+# Copy this file to 'terraform.tfvars' and customize for your deployment
+# DO NOT commit your actual terraform.tfvars file to GitHub!
+
+# Azure Subscription (get from: az account list --output table)
+subscription_id = "00000000-0000-0000-0000-000000000000"
+
+# Required: Must be globally unique across Azure
+# Replace with your own unique names
+openai_service_name = "openai-your-unique-name"
+key_vault_name      = "kv-your-unique-name"
+
+# Azure configuration - Sweden Central has best OpenAI support in Europe
+location            = "swedencentral"
+resource_group_name = "rg-agents-practice"
+
+# Model capacity (TPM in thousands) - Minimal for practice/development
+gpt4_capacity       = 1
+gpt4o_mini_capacity = 5
+embedding_capacity  = 3
+
+# Optional configurations
+# public_network_access_enabled = true
+# create_key_vault = true
+
+# Tags
+tags = {
+  Environment = "Practice"
+  Project     = "AgentFramework"
+  ManagedBy   = "Terraform"
+  CostCenter  = "Learning"
+}

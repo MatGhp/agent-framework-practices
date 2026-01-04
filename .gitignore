@@ -1,0 +1,51 @@
+# .NET / C# build outputs
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+*.DotSettings
+.vs/
+
+# .NET Core / .NET 10
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.log
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+!packages/build/
+**/packages/*
+!**/packages/build/
+
+# Visual Studio files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/*.tfstate.backup
+terraform/.terraform.lock.hcl
+terraform/terraform.tfvars
+terraform/crash.log
+terraform/*.backup
+
+# Azure / Secrets
+*.publishsettings
+*.azurePubxml
+local.settings.json
+
+# OS files
+.DS_Store
+Thumbs.db
