@@ -46,6 +46,11 @@ terraform/*.backup
 *.azurePubxml
 local.settings.json
 
+# Backup files
+*.old
+*.bak
+
 # OS files
 .DS_Store
+Thumbs.db
 Thumbs.db

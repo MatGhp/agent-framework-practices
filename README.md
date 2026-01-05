@@ -6,23 +6,28 @@ A practice repository for learning and experimenting with Microsoft Agent Framew
 
 ```
 agent-framework-practices/
-├── AgentFrameworkQuickStart/    # C# Quick Start application using Microsoft.Agents.AI
-│   ├── Program.cs               # Main agent application
+├── AgentFrameworkQuickStart/       # C# Quick Start application
+│   ├── Program.cs                  # Basic agent with joke-telling
 │   └── AgentFrameworkQuickStart.csproj
 │
-└── terraform/                   # Azure OpenAI infrastructure
-    ├── main.tf                  # Core infrastructure definition
-    ├── variables.tf             # Configuration variables
-    ├── outputs.tf               # Resource outputs
-    ├── README.md                # Terraform usage guide
-    ├── CONTRIBUTING.md          # Development guidelines
-    └── terraform.tfvars.example # Configuration template
+├── AdvancedAgentPractice/          # Advanced Agent Framework practices
+│   ├── Program.cs                  # Function tools, structured output, agent composition
+│   ├── README.md                   # Detailed practice documentation
+│   └── AdvancedAgentPractice.csproj
+│
+└── terraform/                      # Azure OpenAI infrastructure
+    ├── main.tf                     # Core infrastructure definition
+    ├── variables.tf                # Configuration variables
+    ├── outputs.tf                  # Resource outputs
+    ├── README.md                   # Terraform usage guide
+    ├── CONTRIBUTING.md             # Development guidelines
+    └── terraform.tfvars.example    # Configuration template
 ```
 
 ## Components
 
 ### 1. Agent Framework Quick Start
-A simple C# console application demonstrating Microsoft Agent Framework with Azure OpenAI integration.
+A simple C# console application demonstrating Microsoft Agent Framework basics with Azure OpenAI integration.
 
 **Features:**
 - Azure OpenAI client configuration with Azure CLI authentication
@@ -41,7 +46,29 @@ dotnet restore
 dotnet run
 ```
 
-### 2. Azure OpenAI Infrastructure (Terraform)
+### 2. Advanced Agent Practice
+Comprehensive demonstrations of advanced Agent Framework concepts with three complete practices.
+
+**Topics Covered:**
+- ✅ **Function Tools with Approvals** - Human-in-the-loop pattern for sensitive operations
+- 📋 **Structured Output** - Returning data in defined JSON schemas
+- 🔄 **Agent Composition** - Using agents as tools to build multi-agent workflows
+
+**Tutorials Implemented:**
+- [Function tools with human in the loop approvals](https://learn.microsoft.com/en-us/agent-framework/tutorials/agents/function-tools-approvals?pivots=programming-language-csharp)
+- [Producing Structured Output with Agents](https://learn.microsoft.com/en-us/agent-framework/tutorials/agents/structured-output?pivots=programming-language-csharp)
+- [Using an agent as a function tool](https://learn.microsoft.com/en-us/agent-framework/tutorials/agents/agent-as-function-tool?pivots=programming-language-csharp)
+
+**Quick Start:**
+```bash
+cd AdvancedAgentPractice
+dotnet restore
+dotnet run
+```
+
+See [AdvancedAgentPractice/README.md](AdvancedAgentPractice/README.md) for detailed documentation.
+
+### 3. Azure OpenAI Infrastructure (Terraform)
 Complete Terraform module for provisioning Azure OpenAI resources optimized for agent development.
 
 **Features:**
